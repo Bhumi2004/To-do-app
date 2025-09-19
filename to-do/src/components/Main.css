@@ -1,0 +1,26 @@
+body {
+    background-image: url('../images/back.jpg'); /* path to your image */
+    background-size: cover;      /* makes it cover the whole page */
+    background-position: center; /* centers the image */
+    background-repeat: no-repeat; /* prevents tiling */
+    height: 100vh;   
+    margin: 0%;            /* ensures full viewport height */
+}
+
+
+.header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+   
+    border: 4px solid rgb(193, 21, 164);
+   
+}
+.gradient-text {
+  background: linear-gradient(to right, rgb(219, 194, 101), rgb(213, 28, 28));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+

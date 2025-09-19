@@ -1,0 +1,54 @@
+.items {
+  display: flex;
+  justify-content: center;   /* center the task box */
+  margin-top: 20px;
+}
+
+.contents {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* left = task, right = actions */
+  background-color: #ebaff8;
+  width: 600px;
+  padding: 10px 15px;
+  border: 5px solid #bb86ed;
+  font-size: 18px;
+}
+
+#img-task {
+  width: 50px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.headers {
+  flex: 1; /* takes all space between image and actions */
+}
+
+.actions {
+  display: flex;
+  gap: 10px; /* space between trash and edit */
+  align-items: center;
+}
+
+.actions i {
+  cursor: pointer;
+  color: rgb(204, 27, 217);
+  font-size: 20px;
+}
+
+#btn-edit {
+  cursor: pointer;
+  background-color: #a024ae;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+#btn-edit:hover {
+  background-color: #861597;
+}

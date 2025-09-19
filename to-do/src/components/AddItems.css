@@ -1,0 +1,32 @@
+.add-items{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+   
+}
+#add-item{
+    width: 600px;
+    height: 30px;
+    border: 5px solid rgb(210, 65, 200);
+    border-radius: 13px;
+    font-size: 20px;
+}
+
+.btn-add{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 12px;
+    margin-right: 550px;
+}
+
+#btn-add{
+    width: 50px;
+    height: 30px;
+    border-radius: 12px ;
+    border: 3px solid rgb(102, 10, 103);
+   background-color: rgb(189, 84, 191);
+   cursor: pointer;
+   font-size: 15px;
+}
